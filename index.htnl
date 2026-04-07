@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang web cá nhân</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255,255,255,0.8);
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff4d6d;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+        }
+
+        .box {
+            background: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+        /* KHUNG ẢNH */
+        .avatar-frame {
+            padding: 5px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff4d6d, #6a5acd);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .avatar-frame:hover {
+            transform: scale(1.05);
+        }
+
+        .avatar-frame img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            border: 4px solid white;
+        }
+
+        h1, h2 {
+            color: #2c3e50;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.8);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TRANG WEB CÁ NHÂN</h1>
+    <p>"Nơi ngập tràn ước mơ của chính mình"</p>
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Giới thiệu</a>
+        <a href="#">Sở thích</a>
+        <a href="#">Liên hệ</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="box profile">
+        <!-- KHUNG ẢNH ĐẠI DIỆN -->
+        <div class="avatar-frame">
+            <img src="anhcuamgiao.HEIF " alt="Ảnh đại diện">
+        </div>
+
+        <div>
+            <h2>Giới thiệu</h2>
+            <p><strong>Họ và tên:</strong> Mai Nguyễn Xuân Giao</p>
+            <p><strong>Ngày sinh:</strong> 04/08/2008</p>
+            <p><strong>Lớp:</strong> 12A6</p>
+            <p><strong>Trường:</strong> THPT số 1 Nguyễn Huệ</p>
+        </div>
+    </div>
+
+    <div class="box">
+        <h2>Sở thích của tôi</h2>
+        <ul>
+            <li>Ngủ</li>
+            <li>Nghe nhạc</li>
+            <li>Xem phim</li>
+            <li>Đi du lịch</li>
+            <li>Ăn</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>Thông tin liên hệ</h2>
+        <p>Email: maixuan0408@gmail.com</p>
+        <p>Facebook: Giao Mai</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 - Trang web cá nhân</p>
+</footer>
+
+</body>
+</html>
